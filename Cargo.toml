@@ -1,0 +1,15 @@
+[package]
+name = "click-scheduler-rs"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "click-scheduler"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+winapi = { version = "0.3", features = ["winuser"] }
+chrono = "0.4"
+anyhow = "1.0"
